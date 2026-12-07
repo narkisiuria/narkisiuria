@@ -2,9 +2,11 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2937,100:334155&height=120&section=header&text=Hi,%20I'm%20Uria&fontSize=32&fontColor=e5e7eb&animation=fadeIn&fontAlignY=36&desc=Aspiring%20Red%20Teamer%20%7C%2015%20YO%20%7C%20Israel&descAlignY=56&descSize=15" width="100%"/>
 </p>
 
-- I set up simulated organization networks while documenting every set-up/troubleshoot/attack & creating guides out of it.
-- I create / recreate / automate offensive Red Team tools using Python & agent APIs.
-- I create custom reverse shell loaders using different AV Evasion techniques to evade AVs.
+## What I do 
+
+- **I set up simulated organization networks while documenting every set-up/troubleshoot/attack & creating guides out of it.**
+- **I create / recreate / automate offensive Red Team tools using Python & agent APIs.**
+- **I create custom reverse shell loaders using different AV Evasion techniques to evade AVs.**
   
 ## What I work with
 
