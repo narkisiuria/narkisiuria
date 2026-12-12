@@ -25,10 +25,10 @@
 ## Top 6 projects
 
 | Project | What it proves |
-|---|---|
-| [Custom-Win11-Defender-Bypass-Research-Lab-Pipeline](https://github.com/narkisiuria/Custom-Win11-Defender-Bypass-Research-Lab-Pipeline) | Creating a research pipeline on how to bypass windows 11 defender with multiple AV Evasion techniques using custom C loaders, encryption and runner scripts to bypass detection |
-| [Autonomous-Multi-Agent-AI-Hacking-Framework](https://github.com/narkisiuria/Autonomous-Multi-Agent-AI-Hacking-Framework) | Making an autonomous multi agent AI system come together with only using a public agent API with the goal of them completing CTFs & Red Team tasks with no human being involved |
-| [AI-Automated-Red-Team-Tools](https://github.com/narkisiuria/AI-Automated-Red-Team-Tools) | Creating, Recreating and Automating Red Team tools such as Nmap, SearchSploit, Win/Linpeas and custom ones using Python & public agent APIs (groq/mistral) |
-| [AutoRootAI](https://github.com/narkisiuria/AutoRootAI) | A Rust tool that uses AI & automation to root a Linux machine in a single run, with its own test suite for each vulnerability class it detects |
-| [ZeroTraceBaker](https://github.com/narkisiuria/TraceBaker) | An OpSec tool combining a Python AI planner with a fast Rust payload to remove traces and analyze detection gaps after an operation |
-| [CVEs-Custom-Exploit-Research-Lab](https://github.com/narkisiuria/CVEs-Custom-Exploit-Research-Lab) | Analyzing CVEs and writing custom working exploits from scratch for each vulnerability while documenting and explaining every term, troubleshoot, set up, script writing and step in the way |
+| :--- | :--- |
+| [Custom-Rshell-C2-Defender11-Bypass-Agent-Framework](https://github.com/narkisiuria/Custom-Rshell-C2-Defender11-Bypass-Agent-Framework) | Built a custom C++ Command & Control (C2) agent from scratch with socket programming, persistence, and multi-threaded post-exploitation modules to pair with a C-based Defender evader. |
+| [Custom-Win11-Defender-Bypass-Research-Lab-Pipeline](https://github.com/narkisiuria/Custom-Win11-Defender-Bypass-Research-Lab-Pipeline) | Engineered an end-to-end AV evasion pipeline featuring custom C loaders, AMSI bypassing, XOR encryption, and process injection techniques against a fully updated Windows 11 host. |
+| [Proof-Of-Work](https://github.com/narkisiuria/Proof-Of-Work) | Documented manual debugging logs, CTFs and AD lab writeups, and custom tooling built 100% from scratch with zero AI assistance to prove raw engineering and troubleshooting skill. |
+| [Network-PT-AD-lab-setup-with-full-Attack-Guides](https://github.com/narkisiuria/Network-PT-AD-lab-setup-with-full-Attack-Guides) | Built a guide to building an isolated Active Directory lab from scratch and executing real-world attacks (Kerberoasting, LLMNR poisoning, ACL abuse, etc.). |
+| [ZeroTraceBaker](https://github.com/narkisiuria/ZeroTraceBaker) | Created a split-architecture OpSec tool using a Python AI planner and a lightning-fast Rust payload to remove traces and analyze FIM detection gaps. |
+| [Autonomous-Multi-Agent-AI-Hacking-Framework](https://github.com/narkisiuria/Autonomous-Multi-Agent-AI-Hacking-Framework) | Developed an autonomous multi-agent pentesting framework where a leader AI coordinates worker AIs to automate CTFs and Red Team tasks. |
