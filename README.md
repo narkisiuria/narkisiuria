@@ -20,11 +20,11 @@
 
 `Automation & AI:` `Python` `Rust` `Groq/Mistral` `LLM APIs` `Multi-Agent Coordination` `Multithreading` `API Key Rotation`
 
-`AV Evasion & Defender:` `Custom RS` `VT` `C/C++` `Rust` `Process Injection` `Early Bird` `AMSI Bypass` `XOR Encryption` `Custom Loaders` `Donut`
+`AV Evasion & Defender:` `Custom RS` `VT` `C/C++` `Rust` `Process Injection` `Early Bird` `AMSI Bypass` `XOR Encryption` `Donut`
 
 `Offensive & Labs:` `Kali Linux` `OffSec PG` `VB` `AD` `GOAD` `VMs` `CTFs` `Windows Internals` `CVEs` `SearchSploit` `Lin/WinPEAS` `PrivEsc`
 
-`Networking & Data:` `Cisco PT` `Python` `SSL/TLS` `Raw Sockets` `Low Level` `Winsock` `WindowsAPI` `Burp suite` `Wireshark` `Packet Crafting`
+`Networking & Data:` `Cisco PT` `Python` `SSL/TLS` `Raw Sockets` `Winsock` `WindowsAPI` `Burp suite` `Wireshark` `Packet Crafting`
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:334155,100:1f2937&height=70&section=header" width="100%"/>
