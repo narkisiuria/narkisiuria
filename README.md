@@ -22,7 +22,7 @@
 
 `AV Evasion & Defender:` `Custom RS` `VT` `C/C++` `Rust` `Process Injection` `Early Bird` `AMSI Bypass` `XOR Encryption` `Donut`
 
-`Offensive & Labs:` `Kali Linux` `OffSec PG` `VB` `AD` `GOAD` `VMs` `CTFs` `Windows Internals` `CVEs` `SearchSploit` `Lin/WinPEAS` `PrivEsc`
+`Offensive & Labs:` `Kali Linux` `OS PG` `VB` `AD` `GOAD` `VMs` `CTFs` `Windows Internals` `CVEs` `SearchSploit` `Lin/WinPEAS` `PrivEsc`
 
 `Networking & Data:` `Cisco PT` `Python` `SSL/TLS` `Raw Sockets` `Winsock` `WindowsAPI` `Burp suite` `Wireshark` `Packet Crafting`
 
